@@ -7,8 +7,8 @@ class Solution:
             if nums[mid]==target:   #checking condition
                 return mid
             else:
-                if nums[mid]<target:
-                    l=mid+1
+                if nums[mid]<target:    #checking condition
+                    l=mid+1             #search in right side
                 else:
-                    u=mid-1
+                    u=mid-1             #search in left side
         return - 1
